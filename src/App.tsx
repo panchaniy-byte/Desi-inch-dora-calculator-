@@ -4,7 +4,7 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { BookOpen, History, Ruler } from 'lucide-react';
+import { BookOpen, History } from 'lucide-react';
 import { CalculatorDisplay } from './components/CalculatorDisplay';
 import { CalculatorKeypad } from './components/CalculatorKeypad';
 import { HistoryScreen } from './components/HistoryScreen';
@@ -188,9 +188,11 @@ export default function App() {
         {/* Application Header */}
         <header className="flex items-center justify-between gap-2.5 px-1">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="w-8 h-8 rounded-xl bg-[#E6F7F5] border border-[#99F6E4] flex items-center justify-center shrink-0 shadow-[0_1px_3px_rgba(13,148,136,0.08)]">
-              <Ruler className="w-4 h-4 text-[#0F766E]" />
-            </div>
+            <img
+              src="/app-logo.png"
+              alt="INCH-DORA / INCH-AANI CALCULATOR logo"
+              className="w-9 h-9 rounded-xl object-contain shrink-0 shadow-[0_2px_6px_rgba(15,23,42,0.08)]"
+            />
             <div className="min-w-0">
               <h1 className="tracking-tight leading-tight truncate">
                 <span className="text-[12.5px] sm:text-[13.5px] font-extrabold text-[#0F172A]">INCH</span>
