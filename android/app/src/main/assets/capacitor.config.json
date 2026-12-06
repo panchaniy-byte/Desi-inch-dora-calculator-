@@ -1,0 +1,8 @@
+{
+	"appId": "com.manasenterprise.inchdoracalculator",
+	"appName": "Inch-Dora Calculator",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	}
+}

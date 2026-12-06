@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191E24" />
+      <stop offset="100%" stop-color="#0D1013" />
+    </linearGradient>
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bgGrad)" />
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="none" stroke="#2A323C" stroke-width="4" />
+
+  <!-- Top White Digital Readout Window -->
+  <rect x="64" y="68" width="384" height="140" rx="24" fill="#F8FAFC" />
+  <rect x="64" y="68" width="384" height="140" rx="24" fill="none" stroke="#94A3B8" stroke-width="4" />
+
+  <!-- Digital Measurement Mark: 1³" -->
+  <text x="200" y="166" font-family="monospace, sans-serif" font-weight="700" font-size="92" fill="#0F172A">1</text>
+  <text x="262" y="128" font-family="monospace, sans-serif" font-weight="700" font-size="50" fill="#0D9488">3</text>
+  <text x="298" y="148" font-family="monospace, sans-serif" font-weight="700" font-size="68" fill="#F97316">"</text>
+
+  <!-- Ruler Ticks along left of display -->
+  <line x1="92" y1="92" x2="124" y2="92" stroke="#0D9488" stroke-width="6" stroke-linecap="round" />
+  <line x1="92" y1="116" x2="112" y2="116" stroke="#64748B" stroke-width="5" stroke-linecap="round" />
+  <line x1="92" y1="140" x2="124" y2="140" stroke="#0D9488" stroke-width="6" stroke-linecap="round" />
+  <line x1="92" y1="164" x2="112" y2="164" stroke="#64748B" stroke-width="5" stroke-linecap="round" />
+  <line x1="92" y1="188" x2="124" y2="188" stroke="#0D9488" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Keypad Grid Motif -->
+  <!-- Row 1 -->
+  <rect x="64" y="236" width="112" height="58" rx="14" fill="#232A32" stroke="#333C47" stroke-width="2" />
+  <rect x="192" y="236" width="112" height="58" rx="14" fill="#232A32" stroke="#333C47" stroke-width="2" />
+  <rect x="336" y="236" width="112" height="58" rx="14" fill="#F97316" />
+  <path d="M392 252 v26 M379 265 h26" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Row 2 -->
+  <rect x="64" y="310" width="112" height="58" rx="14" fill="#232A32" stroke="#333C47" stroke-width="2" />
+  <rect x="192" y="310" width="112" height="58" rx="14" fill="#0D9488" />
+  <rect x="336" y="310" width="112" height="58" rx="14" fill="#F97316" />
+  <path d="M379 339 h26" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Row 3 -->
+  <rect x="64" y="384" width="112" height="58" rx="14" fill="#232A32" stroke="#333C47" stroke-width="2" />
+  <rect x="192" y="384" width="112" height="58" rx="14" fill="#232A32" stroke="#333C47" stroke-width="2" />
+  <rect x="336" y="384" width="112" height="58" rx="14" fill="url(#silverGrad)" />
+  <path d="M379 406 h26 M379 420 h26" stroke="#0F172A" stroke-width="6" stroke-linecap="round" />
+</svg>
